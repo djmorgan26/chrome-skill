@@ -1,0 +1,10 @@
+{
+  "name": "playwright-browser-skill",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Local Playwright installation for playwright-browser skill",
+  "dependencies": {
+    "playwright": "latest"
+  }
+}
